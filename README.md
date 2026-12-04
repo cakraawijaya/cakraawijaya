@@ -53,6 +53,11 @@ Willing to relocate: Anywhere.
         <th>What it does</th>
     </tr>
     <tr>
+        <td align="left"><h5><a href="https://github.com/cakraawijaya/TH-MING">TH-MING</a></h5></td>
+        <td align="left"><sub><strong>ESP32</strong> · <strong>RS-485</strong> · <strong>MODBUS RTU</strong>  · <strong>MQTT</strong> · <strong>InfluxDB</strong> · <strong>Node-RED</strong> · <strong>Grafana</strong></sub></td>
+        <td align="justify"><span>Industrial IoT system for real-time temperature and humidity monitoring — reads XY-MD02 sensor data via RS485 and Modbus RTU, transmits it over Wi-Fi using MQTT, processes it with Node-RED, stores it in InfluxDB, and visualizes it through Grafana.</span></td>
+    </tr>
+    <tr>
         <td align="left"><h5><a href="https://github.com/cakraawijaya/Automatic-Weather-System">Automatic Weather System</a></h5></td>
         <td align="left"><sub><strong>ESP32</strong> · <strong>MQTT</strong> · <strong>Node-RED</strong> · <strong>MySQL</strong> · <strong>Telegram</strong></sub></td>
         <td align="justify"><span>Real-time weather monitoring system — monitors river water level, temperature, and humidity with live dashboard visualization, historical data logging, early warning alerts, and synchronized threshold control via Telegram.</span></td>
